@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Winter Goodbye — GAO Tech Company Farewell</title>
+    <meta
+      name="description"
+      content="A magical winter wonderland farewell experience dedicated to Sobia Manzoor (SL), Syed Ali Arsal (ASL), and Kawaljot Singh (ASL) at GAO Tech Company."
+    />
+    <meta property="og:title" content="A Winter Goodbye — GAO Tech Company Farewell" />
+    <meta
+      property="og:description"
+      content="Seasons Change. Journeys Continue. Memories Stay Forever. A cinematic winter tribute to Sobia Manzoor, Syed Ali Arsal, and Kawaljot Singh."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#071426" />
+
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+    <!-- Google Fonts: Playfair Display, Cormorant Garamond, Manrope -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to farewell story</a>
+
+    <!-- Multi-Layer Canvas Snowfall & Starlight Bursts -->
+    <canvas id="snowfall-canvas" aria-hidden="true"></canvas>
+    <canvas id="burst-canvas" aria-hidden="true"></canvas>
+    <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- Cinematic Transition Veil -->
+    <div id="cinema-curtain" class="cinema-curtain" aria-hidden="true">
+      <p id="cinema-curtain-text" class="cinema-curtain__text">
+        Seasons Change. Journeys Continue. Memories Stay Forever.
+      </p>
+    </div>
+
+    <!-- Header Navigation (3-Zone Contract) -->
+    <header id="site-header" class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-mark">A Winter Goodbye</a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#cinema-sequence" class="nav-link">Opening</a>
+          <a href="#story" class="nav-link">The Story</a>
+          <a href="#memories" class="nav-link">Memories</a>
+          <a href="#farewell" class="nav-link">Farewell</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            id="sound-toggle"
+            class="sound-toggle"
+            type="button"
+            aria-pressed="false"
+            aria-label="Enable winter ambience"
+          >
+            <svg
+              class="sound-toggle__icon icon-sound-off"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <line x1="23" y1="9" x2="17" y2="15"></line>
+              <line x1="17" y1="9" x2="23" y2="15"></line>
+            </svg>
+            <svg
+              class="sound-toggle__icon icon-sound-on"
+              style="display: none"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+            <span class="sound-toggle__label">Sound Off</span>
+          </button>
+
+          <button
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#cinema-sequence">Opening Credits</a>
+      <a href="#story">The Story</a>
+      <a href="#memories">Memory Boxes</a>
+      <a href="#chapter-clock">Before This Chapter Ends</a>
+      <a href="#farewell">Final Farewell</a>
+    </nav>
+
+    <main id="main-content">
+      <!-- ====================================================
+           HERO — The Magical Entrance (Cinematic Winter Movie)
+           ==================================================== -->
+      <section id="top" class="hero" aria-label="Welcome to A Winter Goodbye">
+        <div class="hero__backdrop" aria-hidden="true">
+          <img
+            src="assets/images/hero-winter-castle.jpg"
+            alt="Snow-covered alpine mountains, frozen pine forest, glowing distant winter castle, and aurora borealis under a crescent moon"
+            class="hero__image"
+            referrerpolicy="no-referrer"
+          />
+          <div class="aurora-layer">
+            <div class="aurora-ribbon aurora-ribbon--cyan"></div>
+            <div class="aurora-ribbon aurora-ribbon--lavender"></div>
+          </div>
+          <div class="cloud-veil">
+            <div class="cloud-band"></div>
+            <div class="cloud-band cloud-band--two"></div>
+          </div>
+          <div class="moon-glow"></div>
+          <div class="hero__scrim"></div>
+        </div>
+
+        <div class="hero__content">
+          <p class="hero__meta">
+            <span>GAO Tech Company</span>
+            <span aria-hidden="true">·</span>
+            <span>A Winter Farewell</span>
+          </p>
+          <h1 class="hero__title">
+            Every Beautiful Journey Has Its Own Winter Story...
+          </h1>
+          <p class="hero__subtitle">
+            Some people come into our lives, leave beautiful memories, and make
+            ordinary moments extraordinary.
+          </p>
+          <div class="hero__actions">
+            <button id="enter-memories-btn" class="btn-primary" type="button">
+              Enter the Winter Memories
+            </button>
+          </div>
+        </div>
+
+        <a href="#cinema-sequence" class="hero__scroll-hint" aria-label="Scroll to opening credits">
+          <span>Scroll</span>
+          <span class="scroll-line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <!-- ====================================================
+           CINEMATIC PERSONALIZED NAME REVEAL
+           ==================================================== -->
+      <section
+        id="cinema-sequence"
+        class="cinema-act"
+        aria-label="Dedicated to our three leaders"
+      >
+        <div class="container">
+          <div class="cinema-stage" data-reveal="fade">
+            <p class="cinema-frame-label">In Honored Appreciation</p>
+
+            <div class="cinema-slide is-active" role="tabpanel" id="slide-sobia" aria-labelledby="tab-sobia">
+              <span class="cinema-slide__order">01 · Leading With Kindness</span>
+              <h2 class="cinema-slide__name">Sobia Manzoor</h2>
+              <p class="cinema-slide__role">Senior Leader (SL) · GAO Tech Company</p>
+              <p class="cinema-slide__line">
+                “True leadership leaves warmth long after the season turns.”
+              </p>
+            </div>
+
+            <div class="cinema-slide" role="tabpanel" id="slide-arsal" aria-labelledby="tab-arsal">
+              <span class="cinema-slide__order">02 · A Brighter Journey</span>
+              <h2 class="cinema-slide__name">Syed Ali Arsal</h2>
+              <p class="cinema-slide__role">Assistant Senior Leader (ASL) · GAO Tech Company</p>
+              <p class="cinema-slide__line">
+                “Every step feels lighter beside genuine support and quiet encouragement.”
+              </p>
+            </div>
+
+            <div class="cinema-slide" role="tabpanel" id="slide-kawaljot" aria-labelledby="tab-kawaljot">
+              <span class="cinema-slide__order">03 · Unforgettable Moments</span>
+              <h2 class="cinema-slide__name">Kawaljot Singh</h2>
+              <p class="cinema-slide__role">Assistant Senior Leader (ASL) · GAO Tech Company</p>
+              <p class="cinema-slide__line">
+                “The simplest shared moments become the stories we carry furthest.”
+              </p>
+            </div>
+
+            <div class="cinema-controls" role="tablist" aria-label="Select leader title reveal">
+              <button
+                id="tab-sobia"
+                class="cinema-dot-btn is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-controls="slide-sobia"
+              >
+                01 · Sobia Manzoor
+              </button>
+              <button
+                id="tab-arsal"
+                class="cinema-dot-btn"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="slide-arsal"
+              >
+                02 · Syed Ali Arsal
+              </button>
+              <button
+                id="tab-kawaljot"
+                class="cinema-dot-btn"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="slide-kawaljot"
+              >
+                03 · Kawaljot Singh
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="container">
+        <div class="hairline-divider" aria-hidden="true"></div>
+      </div>
+
+      <!-- ====================================================
+           THE STORY SECTION — Three Distinct Compositions
+           ==================================================== -->
+      <section id="story" class="section story-section">
+        <div class="container">
+          <header class="section-header" data-reveal>
+            <p class="eyebrow">
+              The Story
+              <span class="sep" aria-hidden="true">·</span>
+              GAO Tech Company
+            </p>
+            <h2 class="section-title">
+              Three People. Countless Memories. One Beautiful Journey.
+            </h2>
+            <p class="section-subtitle">
+              A quiet winter evening set aside to honor the guidance, warmth, and
+              shared moments that shaped our time together.
+            </p>
+          </header>
+
+          <div class="story-stack">
+            <!-- PERSON 01: Sobia Manzoor — Left Framed Editorial -->
+            <article class="leader-chapter" id="leader-sobia">
+              <div class="leader-visual" data-reveal="left">
+                <svg
+                  class="leader-flake leader-flake--one"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.3"
+                  aria-hidden="true"
+                >
+                  <path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"></path>
+                </svg>
+                <div class="art-frame art-frame--gold">
+                  <img
+                    src="assets/images/story-sobia-aurora.jpg"
+                    alt="Ornate glowing brass and crystal lantern resting on a snow-dusted balcony overlooking moonlit peaks and golden aurora"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+                  <div class="art-frame__caption">
+                    A steady lantern over quiet winter peaks.
+                  </div>
+                </div>
+              </div>
+
+              <div class="leader-copy" data-reveal="right">
+                <p class="leader-kicker">Chapter 01 · Senior Leader</p>
+                <h3 class="leader-name">Sobia Manzoor</h3>
+                <p class="leader-role">Senior Leader (SL) · GAO Tech Company</p>
+
+                <div class="leader-message">
+                  <p>
+                    Some people lead with authority, but the truly special ones
+                    lead with kindness, patience, and inspiration.
+                  </p>
+                  <p>
+                    Your leadership has been a beautiful part of this journey.
+                    Thank you for your guidance, encouragement, and the positive
+                    memories you have created along the way.
+                  </p>
+                  <p>
+                    As this chapter comes to an end, we hope the next chapter
+                    brings you endless opportunities, happiness, and success.
+                  </p>
+                  <p>
+                    Your leadership may be moving into a new chapter, but the
+                    respect and memories will remain.
+                  </p>
+                </div>
+
+                <blockquote class="leader-quote">
+                  “Your leadership may be moving into a new chapter, but the
+                  respect and memories will remain.”
+                </blockquote>
+              </div>
+            </article>
+
+            <!-- PERSON 02: Syed Ali Arsal — Reversed Asymmetric Warm Lodge -->
+            <article class="leader-chapter leader-chapter--arsal" id="leader-arsal">
+              <div class="leader-visual" data-reveal="right">
+                <svg
+                  class="leader-flake leader-flake--two"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  aria-hidden="true"
+                >
+                  <path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"></path>
+                </svg>
+                <div class="art-frame art-frame--cyan">
+                  <img
+                    src="assets/images/story-arsal-lodge.jpg"
+                    alt="Warm timber cabin bathed in golden fairy lights amid snow-laden pines under a crystal cyan aurora sky"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+                  <div class="art-frame__caption">
+                    Warm light waiting in the middle of winter.
+                  </div>
+                </div>
+              </div>
+
+              <div class="leader-copy" data-reveal="left">
+                <p class="leader-kicker leader-kicker--cyan">
+                  Chapter 02 · Assistant Senior Leader
+                </p>
+                <h3 class="leader-name">Syed Ali Arsal</h3>
+                <p class="leader-role">
+                  Assistant Senior Leader (ASL) · GAO Tech Company
+                </p>
+
+                <div class="leader-message">
+                  <p>
+                    Every journey becomes more meaningful when someone makes it
+                    easier, brighter, and more enjoyable.
+                  </p>
+                  <p>
+                    Thank you for your support, friendly presence, guidance, and
+                    all the moments that made this experience special.
+                  </p>
+                  <p>
+                    May every new opportunity bring you closer to your dreams.
+                    Keep growing, keep achieving, and keep inspiring people
+                    around you.
+                  </p>
+                  <p>The journey may change, but the memories will stay.</p>
+                </div>
+
+                <blockquote class="leader-quote leader-quote--cyan">
+                  “The journey may change, but the memories will stay.”
+                </blockquote>
+              </div>
+            </article>
+
+            <!-- PERSON 03: Kawaljot Singh — Monumental Lavender Twilight Panel -->
+            <article
+              class="leader-chapter leader-chapter--kawaljot"
+              id="leader-kawaljot"
+              data-reveal
+            >
+              <div class="leader-kawaljot-grid">
+                <div class="leader-copy">
+                  <p class="leader-kicker leader-kicker--lavender">
+                    Chapter 03 · Assistant Senior Leader
+                  </p>
+                  <h3 class="leader-name">Kawaljot Singh</h3>
+                  <p class="leader-role">
+                    Assistant Senior Leader (ASL) · GAO Tech Company
+                  </p>
+
+                  <div class="leader-message">
+                    <p>
+                      Some memories are created through big achievements, while
+                      others are created through simple moments, genuine
+                      connections, and unforgettable experiences.
+                    </p>
+                    <p>
+                      Thank you for being part of this journey and making it
+                      more memorable.
+                    </p>
+                    <p>
+                      As you move forward towards new opportunities, may your
+                      path be filled with success, happiness, confidence, and
+                      wonderful experiences.
+                    </p>
+                    <p>
+                      This is not the end of your story. It is the beginning of
+                      another beautiful chapter.
+                    </p>
+                  </div>
+
+                  <blockquote class="leader-quote leader-quote--lavender">
+                    “This is not the end of your story. It is the beginning of
+                    another beautiful chapter.”
+                  </blockquote>
+                </div>
+
+                <div class="leader-visual">
+                  <div class="art-frame art-frame--lavender">
+                    <img
+                      src="assets/images/story-kawaljot-peaks.jpg"
+                      alt="Glowing winding snowy pathway leading between frosted evergreens toward a soft gold and lavender dawn horizon"
+                      loading="lazy"
+                      referrerpolicy="no-referrer"
+                    />
+                    <div class="art-frame__caption">
+                      Every winding trail opens to a brighter dawn.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================
+           INTERACTIVE 3D GIFT BOXES — Open a Little Box of Memories
+           ==================================================== -->
+      <section id="memories" class="section memories-section">
+        <div class="container">
+          <header class="section-header" data-reveal>
+            <p class="eyebrow">
+              Interactive Keepsakes
+              <span class="sep" aria-hidden="true">·</span>
+              Tap Any Box
+            </p>
+            <h2 class="section-title">Open a Little Box of Memories</h2>
+            <p class="section-subtitle">
+              Each winter gift box holds a quiet note of gratitude wrapped
+              especially for Sobia, Arsal, and Kawaljot.
+            </p>
+          </header>
+
+          <div class="gift-grid">
+            <!-- Gift Box 01: Sobia Manzoor -->
+            <div class="gift-slot" data-theme="gold" data-reveal>
+              <div class="gift-stage">
+                <div class="gift-aura" aria-hidden="true"></div>
+                <button
+                  class="gift-box-btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="gift-note-sobia"
+                  aria-label="Open memory gift box for Sobia Manzoor"
+                >
+                  <span class="gift-body" aria-hidden="true">
+                    <span class="gift-inner-glow"></span>
+                    <span class="gift-ribbon-v"></span>
+                    <span class="gift-ribbon-h"></span>
+                  </span>
+                  <span class="gift-lid" aria-hidden="true">
+                    <span class="gift-lid__band"></span>
+                    <span class="gift-bow"></span>
+                  </span>
+                </button>
+              </div>
+              <h3 class="gift-label-name">Sobia Manzoor</h3>
+              <p class="gift-label-role">Senior Leader (SL)</p>
+              <button
+                class="gift-action-hint"
+                type="button"
+                aria-expanded="false"
+                aria-controls="gift-note-sobia"
+              >
+                Open Memory Box
+              </button>
+              <div id="gift-note-sobia" class="gift-reveal-panel">
+                <p class="gift-reveal-text">
+                  Thank you for showing how calm strength, kindness, and steady
+                  encouragement lift an entire team. Your guidance turned
+                  challenges into moments of confidence we will never forget.
+                </p>
+                <p class="gift-reveal-quote">
+                  “Where grace leads, lasting respect always follows.”
+                </p>
+              </div>
+            </div>
+
+            <!-- Gift Box 02: Syed Ali Arsal -->
+            <div class="gift-slot" data-theme="cyan" data-reveal>
+              <div class="gift-stage">
+                <div class="gift-aura" aria-hidden="true"></div>
+                <button
+                  class="gift-box-btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="gift-note-arsal"
+                  aria-label="Open memory gift box for Syed Ali Arsal"
+                >
+                  <span class="gift-body" aria-hidden="true">
+                    <span class="gift-inner-glow"></span>
+                    <span class="gift-ribbon-v"></span>
+                    <span class="gift-ribbon-h"></span>
+                  </span>
+                  <span class="gift-lid" aria-hidden="true">
+                    <span class="gift-lid__band"></span>
+                    <span class="gift-bow"></span>
+                  </span>
+                </button>
+              </div>
+              <h3 class="gift-label-name">Syed Ali Arsal</h3>
+              <p class="gift-label-role">Assistant Senior Leader (ASL)</p>
+              <button
+                class="gift-action-hint"
+                type="button"
+                aria-expanded="false"
+                aria-controls="gift-note-arsal"
+              >
+                Open Memory Box
+              </button>
+              <div id="gift-note-arsal" class="gift-reveal-panel">
+                <p class="gift-reveal-text">
+                  Thank you for bringing warmth, patience, and genuine support
+                  into our everyday work. You made busy days lighter and helped
+                  turn an internship into a genuinely joyful chapter.
+                </p>
+                <p class="gift-reveal-quote">
+                  “Kindness turns ordinary hours into timeless memories.”
+                </p>
+              </div>
+            </div>
+
+            <!-- Gift Box 03: Kawaljot Singh -->
+            <div class="gift-slot" data-theme="lavender" data-reveal>
+              <div class="gift-stage">
+                <div class="gift-aura" aria-hidden="true"></div>
+                <button
+                  class="gift-box-btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="gift-note-kawaljot"
+                  aria-label="Open memory gift box for Kawaljot Singh"
+                >
+                  <span class="gift-body" aria-hidden="true">
+                    <span class="gift-inner-glow"></span>
+                    <span class="gift-ribbon-v"></span>
+                    <span class="gift-ribbon-h"></span>
+                  </span>
+                  <span class="gift-lid" aria-hidden="true">
+                    <span class="gift-lid__band"></span>
+                    <span class="gift-bow"></span>
+                  </span>
+                </button>
+              </div>
+              <h3 class="gift-label-name">Kawaljot Singh</h3>
+              <p class="gift-label-role">Assistant Senior Leader (ASL)</p>
+              <button
+                class="gift-action-hint"
+                type="button"
+                aria-expanded="false"
+                aria-controls="gift-note-kawaljot"
+              >
+                Open Memory Box
+              </button>
+              <div id="gift-note-kawaljot" class="gift-reveal-panel">
+                <p class="gift-reveal-text">
+                  Thank you for the authentic energy, teamwork, and memorable
+                  conversations shared along the way. Wishing you bold new
+                  beginnings, confidence, and bright milestones ahead.
+                </p>
+                <p class="gift-reveal-quote">
+                  “Every ending quietly prepares a brighter beginning.”
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================
+           THE EMOTIONAL COUNTDOWN — Decorative Winter Clock
+           ==================================================== -->
+      <section id="chapter-clock" class="section clock-section">
+        <div class="container">
+          <div class="clock-wrap" data-reveal>
+            <p class="eyebrow">
+              A Quiet Reflection
+              <span class="sep" aria-hidden="true">·</span>
+              Timeless Memories
+            </p>
+            <h2 class="section-title">
+              Before This Chapter Turns Into a Memory...
+            </h2>
+
+            <div class="winter-clock" aria-hidden="true">
+              <svg viewBox="0 0 280 280" fill="none">
+                <defs>
+                  <radialGradient id="clockCoreGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#F5D58B" stop-opacity="0.28" />
+                    <stop offset="60%" stop-color="#A9DDF5" stop-opacity="0.08" />
+                    <stop offset="100%" stop-color="#071426" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <circle cx="140" cy="140" r="126" fill="url(#clockCoreGlow)" />
+
+                <!-- Outer Filigree Ring -->
+                <g class="clock-ring-outer">
+                  <circle
+                    cx="140"
+                    cy="140"
+                    r="118"
+                    stroke="#A9DDF5"
+                    stroke-opacity="0.32"
+                    stroke-width="1"
+                    stroke-dasharray="4 10"
+                  />
+                  <circle cx="140" cy="22" r="3" fill="#F5D58B" />
+                  <circle cx="258" cy="140" r="2.5" fill="#74D7F2" />
+                  <circle cx="140" cy="258" r="3" fill="#F5D58B" />
+                  <circle cx="22" cy="140" r="2.5" fill="#C8B9F0" />
+                </g>
+
+                <!-- Inner Dial -->
+                <circle
+                  cx="140"
+                  cy="140"
+                  r="98"
+                  stroke="#F5D58B"
+                  stroke-opacity="0.38"
+                  stroke-width="1.2"
+                />
+
+                <!-- Delicate 12 Constellation Markers -->
+                <g stroke="#F8FCFF" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round">
+                  <line x1="140" y1="48" x2="140" y2="58" />
+                  <line x1="140" y1="222" x2="140" y2="232" />
+                  <line x1="48" y1="140" x2="58" y2="140" />
+                  <line x1="222" y1="140" x2="232" y2="140" />
+                  <line x1="186" y1="60" x2="181" y2="68" />
+                  <line x1="220" y1="94" x2="212" y2="99" />
+                  <line x1="220" y1="186" x2="212" y2="181" />
+                  <line x1="186" y1="220" x2="181" y2="212" />
+                  <line x1="94" y1="220" x2="99" y2="212" />
+                  <line x1="60" y1="186" x2="68" y2="181" />
+                  <line x1="60" y1="94" x2="68" y2="99" />
+                  <line x1="94" y1="60" x2="99" y2="68" />
+                </g>
+
+                <!-- Inner Crystal Starburst -->
+                <g class="clock-ring-inner" stroke="#A9DDF5" stroke-opacity="0.28" stroke-width="1">
+                  <circle cx="140" cy="140" r="64" stroke-dasharray="2 6" />
+                  <path d="M140 82 L147 133 L198 140 L147 147 L140 198 L133 147 L82 140 L133 133 Z" />
+                </g>
+
+                <!-- Decorative Clock Hands -->
+                <g class="clock-hand-hour">
+                  <line
+                    x1="140"
+                    y1="140"
+                    x2="140"
+                    y2="92"
+                    stroke="#F5D58B"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                  />
+                </g>
+                <g class="clock-hand-minute">
+                  <line
+                    x1="140"
+                    y1="140"
+                    x2="192"
+                    y2="140"
+                    stroke="#F8FCFF"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </g>
+
+                <circle cx="140" cy="140" r="5" fill="#F5D58B" />
+                <circle cx="140" cy="140" r="2" fill="#071426" />
+              </svg>
+            </div>
+
+            <p class="clock-quote">
+              “Time moves forward, chapters come to an end, and new journeys
+              begin. But the beautiful moments we share become memories that
+              time cannot erase.”
+            </p>
+            <p class="clock-note">
+              Some moments are too meaningful to measure in dates.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================
+           THE FINAL FAREWELL — Cinematic Ending & Three Stars
+           ==================================================== -->
+      <section id="farewell" class="farewell-section" aria-label="Final Farewell Letter">
+        <div class="farewell__backdrop" aria-hidden="true">
+          <img
+            src="assets/images/finale-lantern-path.jpg"
+            alt="Peaceful snow-covered pine forest with glowing brass lanterns lighting a winding path beneath aurora borealis"
+            class="farewell__image"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+          <div class="farewell__scrim"></div>
+        </div>
+
+        <div class="container">
+          <div class="farewell-letter" data-reveal>
+            <p class="eyebrow">
+              Final Farewell
+              <span class="sep" aria-hidden="true">·</span>
+              GAO Tech Company
+            </p>
+            <h2 class="farewell-letter__salutation">
+              Dear Sobia, Arsal &amp; Kawaljot,
+            </h2>
+
+            <div class="farewell-letter__body">
+              <p>
+                Every journey has a beginning, every chapter has its moments,
+                and every beautiful story deserves a memorable ending.
+              </p>
+              <p>
+                Today, we may be saying goodbye to this chapter, but we are not
+                saying goodbye to the respect, happiness, lessons, and memories
+                you have given us.
+              </p>
+              <p>Thank you for being part of GAO Tech Company.</p>
+              <p>
+                Wherever life takes you next, may your dreams grow bigger, your
+                opportunities become brighter, and your future shine brighter
+                than the winter stars.
+              </p>
+              <p>You will always be remembered.</p>
+            </div>
+
+            <p class="farewell-letter__closing">
+              With respect, gratitude &amp; best wishes.
+            </p>
+            <p class="farewell-letter__signature">
+              — From Your GAO Tech Company Team
+            </p>
+
+            <p class="farewell-tagline">
+              “Not Every Goodbye Is an Ending. Some Are Simply Beautiful
+              Beginnings.”
+            </p>
+
+            <div class="hero__actions">
+              <button
+                id="keep-memories-btn"
+                class="btn-primary"
+                type="button"
+              >
+                Keep the Memories Alive
+              </button>
+              <button
+                id="replay-opening-btn"
+                class="btn-secondary"
+                type="button"
+              >
+                Replay Opening
+              </button>
+            </div>
+
+            <!-- Final Surprise: Three Glowing Stars -->
+            <div
+              id="stars-surprise"
+              class="stars-surprise"
+              aria-hidden="true"
+            >
+              <h3 class="stars-surprise__heading">
+                Three Stars Above the Winter Sky
+              </h3>
+              <p class="stars-surprise__sub">
+                Each glowing star represents one of our leaders. Select any star
+                to reveal its closing wish.
+              </p>
+
+              <div class="constellation-wrap">
+                <div class="constellation-line" aria-hidden="true"></div>
+
+                <button
+                  class="star-node"
+                  type="button"
+                  data-star="sobia"
+                  aria-pressed="false"
+                >
+                  <span class="star-orb" aria-hidden="true">
+                    <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 1.5l2.55 7.45L22 12l-7.45 3.05L12 22.5l-2.55-7.45L2 12l7.45-3.05L12 1.5z" />
+                    </svg>
+                  </span>
+                  <span class="star-node__name">Sobia Manzoor</span>
+                  <span class="star-node__role">Senior Leader (SL)</span>
+                </button>
+
+                <button
+                  class="star-node"
+                  type="button"
+                  data-star="arsal"
+                  aria-pressed="false"
+                >
+                  <span class="star-orb" aria-hidden="true">
+                    <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 1.5l2.55 7.45L22 12l-7.45 3.05L12 22.5l-2.55-7.45L2 12l7.45-3.05L12 1.5z" />
+                    </svg>
+                  </span>
+                  <span class="star-node__name">Syed Ali Arsal</span>
+                  <span class="star-node__role">Assistant Senior Leader (ASL)</span>
+                </button>
+
+                <button
+                  class="star-node"
+                  type="button"
+                  data-star="kawaljot"
+                  aria-pressed="false"
+                >
+                  <span class="star-orb" aria-hidden="true">
+                    <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 1.5l2.55 7.45L22 12l-7.45 3.05L12 22.5l-2.55-7.45L2 12l7.45-3.05L12 1.5z" />
+                    </svg>
+                  </span>
+                  <span class="star-node__name">Kawaljot Singh</span>
+                  <span class="star-node__role">Assistant Senior Leader (ASL)</span>
+                </button>
+              </div>
+
+              <div id="star-wish-box" class="star-wish-box" aria-live="polite">
+                Select one of the three glowing stars above to read a closing blessing.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================
+         FOOTER
+         ==================================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <p class="footer-motto">
+          Seasons Change. Journeys Continue. Memories Stay Forever.
+        </p>
+
+        <div class="footer-links">
+          <span>Dedicated to Sobia Manzoor, Syed Ali Arsal &amp; Kawaljot Singh</span>
+          <span aria-hidden="true">·</span>
+          <a href="winter-farewell.zip" download="winter-farewell.zip">
+            Download GitHub Pages ZIP
+          </a>
+        </div>
+
+        <p class="footer-credit">
+          Created by
+          <a
+            href="https://mdparvezmussaruf.github.io/MD-Parvez-Mussaruf/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            MD Parvez Mussaruf
+          </a>
+          &copy; 2026
+        </p>
+      </div>
+    </footer>
+
+    <!-- Subtle Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- Scripts (Vanilla ES6+, no frameworks, zero build required) -->
+    <script src="js/snowfall.js" defer></script>
+    <script src="js/interactions.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

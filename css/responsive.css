@@ -1,0 +1,225 @@
+/* ============================================================
+   A WINTER GOODBYE — Responsive Breakpoints
+   Tested across: 320, 375, 390, 430, 768, 1024, 1440, 1920px
+   ============================================================ */
+
+/* Large Widescreens (1600px+) */
+@media (min-width: 1600px) {
+  :root {
+    --container-max: 1240px;
+  }
+
+  .section {
+    padding: 128px 0;
+  }
+}
+
+/* Laptop / Tablet Landscape (max 1024px) */
+@media (max-width: 1024px) {
+  .leader-chapter,
+  .leader-chapter--arsal {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: 44px;
+  }
+
+  .leader-chapter--kawaljot {
+    padding: 44px 36px;
+  }
+
+  .leader-kawaljot-grid {
+    gap: 36px;
+  }
+
+  .gift-grid {
+    gap: 24px;
+  }
+
+  .farewell-letter {
+    padding: 48px 36px;
+  }
+}
+
+/* Tablet Portrait (max 860px) */
+@media (max-width: 860px) {
+  .primary-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .leader-chapter,
+  .leader-chapter--arsal,
+  .leader-kawaljot-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .leader-chapter--arsal .leader-visual,
+  .leader-chapter--arsal .leader-copy {
+    order: initial;
+  }
+
+  .leader-visual {
+    max-width: 440px;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .story-stack {
+    gap: 88px;
+  }
+
+  .gift-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 440px;
+    margin-inline: auto;
+    gap: 44px;
+  }
+
+  .constellation-line {
+    display: none;
+  }
+}
+
+/* Mobile (max 640px) */
+@media (max-width: 640px) {
+  :root {
+    --header-height: 62px;
+  }
+
+  .container,
+  .container--narrow {
+    width: calc(100% - 32px);
+  }
+
+  .section {
+    padding: 76px 0;
+  }
+
+  .section-header {
+    margin-bottom: 48px;
+  }
+
+  .brand-mark {
+    font-size: 1rem;
+  }
+
+  .sound-toggle {
+    padding: 8px 12px;
+    min-height: 44px;
+    font-size: 0.78rem;
+  }
+
+  .sound-toggle__label {
+    display: none;
+  }
+
+  .hero {
+    padding: 104px 0 76px;
+    min-height: 100svh;
+  }
+
+  .hero__content {
+    padding: 0 8px;
+  }
+
+  .hero__meta {
+    font-size: 0.78rem;
+    gap: 6px;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero__actions .btn-primary,
+  .hero__actions .btn-secondary {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .hero__scroll-hint {
+    bottom: 16px;
+  }
+
+  .cinema-act {
+    padding: 72px 0;
+  }
+
+  .cinema-stage {
+    padding: 44px 16px;
+    min-height: 300px;
+  }
+
+  .cinema-controls {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .cinema-dot-btn {
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
+    min-height: 44px;
+  }
+
+  .leader-chapter--kawaljot {
+    padding: 32px 20px;
+  }
+
+  .leader-flake {
+    display: none;
+  }
+
+  .winter-clock {
+    width: 230px;
+    height: 230px;
+    margin-bottom: 36px;
+  }
+
+  .farewell-section {
+    padding: 84px 0 76px;
+  }
+
+  .farewell-letter {
+    padding: 36px 22px;
+  }
+
+  .farewell-letter__body {
+    text-align: left;
+    font-size: 0.96rem;
+  }
+
+  .constellation-wrap {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .cursor-glow {
+    display: none;
+  }
+}
+
+/* Very small screens (320px - 375px) */
+@media (max-width: 380px) {
+  .hero__title {
+    font-size: 2.05rem;
+  }
+
+  .btn-primary {
+    padding: 14px 20px;
+    font-size: 0.85rem;
+  }
+
+  .gift-stage {
+    width: 190px;
+    height: 190px;
+  }
+
+  .farewell-letter {
+    padding: 28px 16px;
+  }
+}
